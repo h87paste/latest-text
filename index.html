@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html>
+<body style="font-family: sans-serif; white-space: pre-wrap;">
+<h3>Latest Text</h3>
+<div id="content">Loading...</div>
+
+<script>
+fetch('data.txt')
+  .then(r => r.text())
+  .then(t => document.getElementById('content').innerText = t);
+</script>
+</body>
+</html>
